@@ -1,0 +1,18 @@
+{
+  "name": "Segmento B",
+  "fields": [
+    { "name": "codigoBanco",   "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",          "start": 3,   "end": 7,   "label": "Lote" },
+    { "name": "nroSequencial", "start": 8,   "end": 13,  "label": "Nº Sequencial" },
+    { "name": "segmento",      "start": 13,  "end": 14,  "label": "Segmento" },
+    { "name": "tipoInscricao", "start": 17,  "end": 18,  "label": "Tipo de Inscrição" },
+    { "name": "cpfCnpj",       "start": 18,  "end": 32,  "label": "CPF/CNPJ do Favorecido" },
+    { "name": "endereco",      "start": 32,  "end": 62,  "label": "Endereço" },
+    { "name": "numeroEnd",     "start": 62,  "end": 67,  "label": "Número" },
+    { "name": "complemento",   "start": 67,  "end": 82,  "label": "Complemento" },
+    { "name": "bairro",        "start": 82,  "end": 97,  "label": "Bairro" },
+    { "name": "cidade",        "start": 97,  "end": 117, "label": "Cidade" },
+    { "name": "cep",           "start": 117, "end": 125, "label": "CEP" },
+    { "name": "uf",            "start": 125, "end": 127, "label": "UF" }
+  ]
+}

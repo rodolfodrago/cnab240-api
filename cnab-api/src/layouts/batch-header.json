@@ -1,0 +1,13 @@
+{
+  "name": "Header de Lote",
+  "fields": [
+    { "name": "codigoBanco",     "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",            "start": 3,   "end": 7,   "label": "Lote" },
+    { "name": "tipoOperacao",    "start": 8,   "end": 9,   "label": "Tipo de Operação (C/D)" },
+    { "name": "tipoServico",     "start": 9,   "end": 11,  "label": "Tipo de Serviço" },
+    { "name": "formaLancamento", "start": 11,  "end": 13,  "label": "Forma de Lançamento" },
+    { "name": "versaoLayout",    "start": 13,  "end": 16,  "label": "Versão do Layout do Lote" },
+    { "name": "nomeEmpresa",     "start": 72,  "end": 102, "label": "Nome da Empresa" },
+    { "name": "finalidadeLote",  "start": 102, "end": 142, "label": "Finalidade do Lote" }
+  ]
+}

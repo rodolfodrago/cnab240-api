@@ -1,0 +1,10 @@
+{
+  "name": "Trailer de Lote",
+  "fields": [
+    { "name": "codigoBanco",      "start": 0,  "end": 3,  "label": "Código do Banco" },
+    { "name": "lote",             "start": 3,  "end": 7,  "label": "Lote" },
+    { "name": "tipoRegistro",     "start": 7,  "end": 8,  "label": "Tipo de Registro" },
+    { "name": "qtdRegistros",     "start": 17, "end": 23, "label": "Qtd. de Registros no Lote" },
+    { "name": "somatorioValores", "start": 23, "end": 41, "label": "Somatório dos Valores" }
+  ]
+}

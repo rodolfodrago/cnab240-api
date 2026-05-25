@@ -1,0 +1,23 @@
+{
+  "name": "Segmento A",
+  "fields": [
+    { "name": "codigoBanco",       "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",              "start": 3,   "end": 7,   "label": "Lote" },
+    { "name": "nroSequencial",     "start": 8,   "end": 13,  "label": "Nº Sequencial" },
+    { "name": "segmento",          "start": 13,  "end": 14,  "label": "Segmento" },
+    { "name": "codigoMovimento",   "start": 14,  "end": 15,  "label": "Código de Movimento" },
+    { "name": "codigoCamara",      "start": 15,  "end": 17,  "label": "Câmara Centralizadora" },
+    { "name": "bancoFavorecido",   "start": 17,  "end": 20,  "label": "Banco do Favorecido" },
+    { "name": "agenciaFavorecido", "start": 20,  "end": 25,  "label": "Agência do Favorecido" },
+    { "name": "dvAgencia",         "start": 25,  "end": 26,  "label": "DV da Agência" },
+    { "name": "contaFavorecido",   "start": 26,  "end": 38,  "label": "Conta do Favorecido" },
+    { "name": "dvConta",           "start": 38,  "end": 39,  "label": "DV da Conta" },
+    { "name": "nomeFavorecido",    "start": 40,  "end": 70,  "label": "Nome do Favorecido" },
+    { "name": "dataPagamento",     "start": 90,  "end": 98,  "label": "Data do Pagamento (DDMMAAAA)" },
+    { "name": "tipoMoeda",         "start": 98,  "end": 101, "label": "Tipo da Moeda" },
+    { "name": "valorPagamento",    "start": 116, "end": 131, "label": "Valor do Pagamento" },
+    { "name": "nroDocEmpresa",     "start": 131, "end": 151, "label": "Nº do Documento (Empresa)" },
+    { "name": "dataEfetivacao",    "start": 151, "end": 159, "label": "Data de Efetivação" },
+    { "name": "valorEfetivado",    "start": 159, "end": 174, "label": "Valor Efetivado" }
+  ]
+}

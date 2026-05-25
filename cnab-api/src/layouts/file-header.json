@@ -1,0 +1,16 @@
+{
+  "name": "Header de Arquivo",
+  "fields": [
+    { "name": "codigoBanco",   "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "tipoRegistro",  "start": 7,   "end": 8,   "label": "Tipo de Registro" },
+    { "name": "tipoInscricao", "start": 17,  "end": 18,  "label": "Tipo de Inscrição" },
+    { "name": "cnpjEmpresa",   "start": 18,  "end": 32,  "label": "CNPJ/CPF da Empresa" },
+    { "name": "nomeEmpresa",   "start": 72,  "end": 102, "label": "Nome da Empresa" },
+    { "name": "nomeBanco",     "start": 102, "end": 132, "label": "Nome do Banco" },
+    { "name": "codigoRemessa", "start": 142, "end": 143, "label": "Remessa (1) / Retorno (2)" },
+    { "name": "dataGeracao",   "start": 143, "end": 151, "label": "Data de Geração (DDMMAAAA)" },
+    { "name": "horaGeracao",   "start": 151, "end": 157, "label": "Hora de Geração (HHMMSS)" },
+    { "name": "numeroArquivo", "start": 157, "end": 164, "label": "Nº Sequencial do Arquivo" },
+    { "name": "versaoLayout",  "start": 164, "end": 167, "label": "Versão do Layout" }
+  ]
+}

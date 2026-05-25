@@ -1,0 +1,21 @@
+{
+  "name": "Segmento N",
+  "fields": [
+    { "name": "codigoBanco",         "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",                "start": 3,   "end": 7,   "label": "Lote" },
+    { "name": "nroSequencial",       "start": 8,   "end": 13,  "label": "Nº Sequencial" },
+    { "name": "segmento",            "start": 13,  "end": 14,  "label": "Segmento" },
+    { "name": "codigoMovimento",     "start": 14,  "end": 15,  "label": "Código de Movimento" },
+    { "name": "codigoTributo",       "start": 15,  "end": 17,  "label": "Código do Tributo" },
+    { "name": "codigoReceita",       "start": 17,  "end": 23,  "label": "Código da Receita" },
+    { "name": "tipoInscricao",       "start": 23,  "end": 24,  "label": "Tipo de Inscrição" },
+    { "name": "cpfCnpj",             "start": 24,  "end": 38,  "label": "CPF/CNPJ" },
+    { "name": "periodoApuracao",     "start": 38,  "end": 46,  "label": "Período de Apuração (DDMMAAAA)" },
+    { "name": "numeroReferencia",    "start": 46,  "end": 63,  "label": "Número de Referência" },
+    { "name": "valorPrincipal",      "start": 63,  "end": 78,  "label": "Valor Principal" },
+    { "name": "valorMulta",          "start": 78,  "end": 93,  "label": "Valor da Multa" },
+    { "name": "valorJuros",          "start": 93,  "end": 108, "label": "Valor dos Juros" },
+    { "name": "dataPagamento",       "start": 108, "end": 116, "label": "Data do Pagamento (DDMMAAAA)" },
+    { "name": "valorTotalPagamento", "start": 116, "end": 131, "label": "Valor Total" }
+  ]
+}

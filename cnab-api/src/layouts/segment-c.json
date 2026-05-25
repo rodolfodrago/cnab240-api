@@ -1,0 +1,13 @@
+{
+  "name": "Segmento C",
+  "fields": [
+    { "name": "codigoBanco",   "start": 0,  "end": 3,  "label": "Código do Banco" },
+    { "name": "lote",          "start": 3,  "end": 7,  "label": "Lote" },
+    { "name": "nroSequencial", "start": 8,  "end": 13, "label": "Nº Sequencial" },
+    { "name": "segmento",      "start": 13, "end": 14, "label": "Segmento" },
+    { "name": "valorIR",       "start": 17, "end": 32, "label": "Valor do IR" },
+    { "name": "valorISS",      "start": 32, "end": 47, "label": "Valor do ISS" },
+    { "name": "valorIOF",      "start": 47, "end": 62, "label": "Valor do IOF" },
+    { "name": "valorOutros",   "start": 62, "end": 77, "label": "Outros Descontos" }
+  ]
+}
