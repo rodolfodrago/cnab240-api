@@ -1,0 +1,14 @@
+{
+  "name": "Segmento O",
+  "fields": [
+    { "name": "codigoBanco",        "start": 0,  "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",               "start": 3,  "end": 7,   "label": "Lote" },
+    { "name": "nroSequencial",      "start": 8,  "end": 13,  "label": "Nº Sequencial" },
+    { "name": "segmento",           "start": 13, "end": 14,  "label": "Segmento" },
+    { "name": "codigoMovimento",    "start": 14, "end": 15,  "label": "Código de Movimento" },
+    { "name": "codigoBarras",       "start": 17, "end": 61,  "label": "Código de Barras" },
+    { "name": "nomeConcessionaria", "start": 61, "end": 91,  "label": "Nome da Concessionária" },
+    { "name": "dataPagamento",      "start": 91, "end": 99,  "label": "Data do Pagamento (DDMMAAAA)" },
+    { "name": "valorPagamento",     "start": 99, "end": 114, "label": "Valor do Pagamento" }
+  ]
+}

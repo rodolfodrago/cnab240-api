@@ -1,0 +1,9 @@
+{
+  "name": "Trailer de Arquivo",
+  "fields": [
+    { "name": "codigoBanco",  "start": 0,  "end": 3,  "label": "Código do Banco" },
+    { "name": "tipoRegistro", "start": 7,  "end": 8,  "label": "Tipo de Registro" },
+    { "name": "qtdLotes",     "start": 17, "end": 23, "label": "Qtd. de Lotes do Arquivo" },
+    { "name": "qtdRegistros", "start": 23, "end": 29, "label": "Qtd. de Registros do Arquivo" }
+  ]
+}

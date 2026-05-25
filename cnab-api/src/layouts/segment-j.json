@@ -1,0 +1,19 @@
+{
+  "name": "Segmento J",
+  "fields": [
+    { "name": "codigoBanco",        "start": 0,   "end": 3,   "label": "Código do Banco" },
+    { "name": "lote",               "start": 3,   "end": 7,   "label": "Lote" },
+    { "name": "nroSequencial",      "start": 8,   "end": 13,  "label": "Nº Sequencial" },
+    { "name": "segmento",           "start": 13,  "end": 14,  "label": "Segmento" },
+    { "name": "codigoMovimento",    "start": 14,  "end": 15,  "label": "Código de Movimento" },
+    { "name": "codigoBarras",       "start": 17,  "end": 61,  "label": "Código de Barras" },
+    { "name": "nomeCedente",        "start": 61,  "end": 91,  "label": "Nome do Cedente" },
+    { "name": "dataVencimento",     "start": 91,  "end": 99,  "label": "Data de Vencimento (DDMMAAAA)" },
+    { "name": "valorTitulo",        "start": 99,  "end": 114, "label": "Valor do Título" },
+    { "name": "descontoAbatimento", "start": 114, "end": 129, "label": "Desconto/Abatimento" },
+    { "name": "acrescimoMora",      "start": 129, "end": 144, "label": "Acréscimo/Mora" },
+    { "name": "dataPagamento",      "start": 144, "end": 152, "label": "Data do Pagamento (DDMMAAAA)" },
+    { "name": "valorPagamento",     "start": 152, "end": 167, "label": "Valor do Pagamento" },
+    { "name": "nroDocEmpresa",      "start": 167, "end": 187, "label": "Nº do Documento (Empresa)" }
+  ]
+}
