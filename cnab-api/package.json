@@ -4,7 +4,8 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "generate-sample": "node scripts/generate-sample.js"
   },
   "jest": {
     "testEnvironment": "node",
